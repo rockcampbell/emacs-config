@@ -1,0 +1,6 @@
+cd
+ls
+clear
+clear
+sudo pacman -Syu
+exit
